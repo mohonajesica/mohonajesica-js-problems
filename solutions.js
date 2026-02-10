@@ -48,29 +48,25 @@ console.log(factorial(5)); // 120
 
 // Problem 5: FizzBuzz
 
-function fizzBuzz() 
-{
-  for (let i = 1; i <= 100; i++) 
+console.log ( "NUMBERS : 1 to 100")
+  for ( let i=1;i <=100;i ++)
   {
-    if (i % 3 === 0 && i % 5 === 0) 
+    if ( i %3==0)
     {
-      console.log("FizzBuzz");
-    } 
-    else if (i % 3 === 0) 
-    {
-      console.log("Fizz");
-    } 
-    else if (i % 5 === 0) 
-    {
-      console.log("Buzz");
+        console.log ( "Fizz")
     }
-    else 
+    else if ( i%5==0)
     {
-      console.log(i);
+        console.log("Buzz")
+    }
+    if(i%3==0 && i%5==0)
+    {
+        console.log("FizzBuzz")
+    }
+    else{
+        console.log (i)
     }
   }
-}
-
 
 // Problem 6: Sum of Array
 
@@ -257,22 +253,6 @@ function sumOfDigits(num) {
 }
 console.log(sumOfDigits(1234)); // 10
 
-
-// Problem 20: Object Deep Clone
-
-function deepClone(obj) {
-  if (obj === null || typeof obj !== "object"){
-    return obj;
-  } 
-
-  let copy = Array.isArray(obj) ? [] : {};
-
-  for (let key in obj) {
-    copy[key] = deepClone(obj[key]);
-  }
-
-  return copy;
-}
 
 
 
